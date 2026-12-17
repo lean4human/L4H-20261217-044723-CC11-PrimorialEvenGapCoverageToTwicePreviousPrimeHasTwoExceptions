@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-044723-CC11-PrimorialEvenGapCoverageToTwicePreviousPrimeHasTwoExceptions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5229a9fbc417bf2645dcc76094a25dd863d046510e11ed5a1dd2e08af49c8546",
+      "source": {
+        "revision": "5396984346a65b3023f6fcbaddbedae5a1f28bb2",
+        "path": "README.md",
+        "sha256": "f76e56a262115e610cb123c623148ce9f6f614386db0dcb474c13bafa2668988",
+        "authors": [
+          "Mario Ziller"
+        ],
+        "locator": "Printed and PDF p. 13, Section 4, the paragraph beginning “A simple lower bound on potential non-existent differences,” with the proposed exception list for the sixth and eighth primorials.",
+        "prior_credit": "Mario Ziller proposed that the sixth and eighth primorials give the only exceptions in his 2020 preprint. His Table 1 identifies the two failures and provides computational evidence through the forty-fourth primorial. Ziller credits Alphonse de Polignac with the original universal inequality."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove or disprove Mario Ziller’s conjecture that for every integer $k>1$,\n$$\n\\bigl(\\text{every positive even integer }t\\le 2p_{k-1}\\text{ belongs to }G_k\\bigr)\n\\quad\\Longleftrightarrow\\quad\nk\\notin\\{6,8\\}.\n$$\n\nZiller attributes to Alphonse de Polignac the conjecture that $2p_{k-1}\\le N_{\\min}(k)$ holds for every integer $k>1$. After identifying its failures at $k=6$ and $k=8$, Ziller writes, “Perhaps these are the only exceptions because the quotient $N_{\\min}(k)/p_{k-1}$ appears to grow on average.”\n\nTable 1 gives $20\\notin G_6$ with $2p_5=22$, and $32\\notin G_8$ with $2p_7=34$. Its computed values of $N_{\\min}(k)$ show coverage at all other indices in the range $2\\le k\\le 44$. The conjecture asks whether coverage also holds at every $k>44$.",
+          "title": "Ziller’s conjecture on the two exceptions to even gap coverage up to twice the preceding prime",
+          "value": "The conjecture asks whether the two documented failures exhaust the indices at which an even gap is missing within twice the preceding prime. It gives a specific cutoff from the primes themselves."
+        },
+        "zh": {
+          "statement": "证明或否证 Mario Ziller 的猜想。对每个整数 $k>1$，都有\n$$\n\\bigl(\\text{每个满足 }t\\le 2p_{k-1}\\text{ 的正偶整数 }t\\text{ 都属于 }G_k\\bigr)\n\\quad\\Longleftrightarrow\\quad\nk\\notin\\{6,8\\}.\n$$\n\n据 Ziller 转述，Alphonse de Polignac 曾猜测不等式 $2p_{k-1}\\le N_{\\min}(k)$ 对所有 $k>1$ 成立。Ziller 指出该不等式在 $k=6$ 和 $k=8$ 时失效，随后写道：“也许这就是仅有的两个例外，因为商 $N_{\\min}(k)/p_{k-1}$ 看起来平均而言会增长。”\n\n表 1 给出 $20\\notin G_6$，而 $2p_5=22$。表中还给出 $32\\notin G_8$，而 $2p_7=34$。表中算出的 $N_{\\min}(k)$ 表明，$2\\le k\\le 44$ 范围内的其余下标均满足覆盖条件。这个猜想询问覆盖条件是否也对每个 $k>44$ 成立。",
+          "title": "Ziller 关于素数连乘积的偶间隔覆盖至前一素数两倍仅有两个例外的猜想",
+          "value": "该猜想询问，前一素数两倍以内缺少偶间隔的下标是否恰好是已有计算记录的两个下标。这个范围的端点直接由素数序列给出。"
+        }
+      }
+    }
+  }
 }
